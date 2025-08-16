@@ -1,0 +1,352 @@
+body {
+	color: #000000;
+	font: 12px Tahoma, sans-serif;
+	background-color: #f6eaea;
+	border-top: 5px solid #7e7e7e;
+	margin: 0;
+}
+input[type="text"] {
+	background-color: #f3f3f3;
+	border: 1px solid #e7e7e7;
+	height: 30px;
+	color: #b2b2b2;
+	padding: 0 10px;
+	vertical-align: top;
+}
+button {
+	color: #fff;
+	background-color: #29c5e6;
+	border: none;
+	height: 32px;
+	font-family: 'Oswald', sans-serif;
+}
+p {
+	margin: 20px 0;
+}
+
+.wrapper {
+    max-width:960px; /* не съезжает!!! */
+    margin: auto;
+}
+header {
+    padding: 20px 0;
+    background-image: url('../BS_site/Img/head.png');
+    background-repeat: repeat-x;
+    min-height: 100px;
+}
+.logo {
+    float: left;
+}
+.discript {
+    margin-left: 20%;
+    color: rgb(19, 8, 8);
+    font-size: 15px;
+    float: left;
+}
+form[name="search"] {
+    margin-left: 20%;
+    margin-top: 2%;
+    float: left;
+}
+nav {
+    clear: both;
+    background-color: #f3f3f3;
+}
+nav a {
+    text-decoration: none;
+}
+nav ul {
+    margin: 0;
+    padding: 0;
+}
+nav li {
+    list-style-position: inside;
+    font: 14px 'Oswald', sans-serif;
+    padding: 10px;
+}
+nav li:hover {
+    background-color: #29c5e6;
+    color: red;
+}
+.top-menu li {
+    display: inline-block;
+    padding: 10px 30px;
+    margin: 3px;
+    background: #f3f3f3;
+    border-left: 1px solid lightgray;
+}
+.top-menu a {
+    color: #b2b2b2;
+}
+.heading {
+    background-color: #f3f3f3;
+    margin: 0px 0;
+    padding-left: 4px;
+}
+h1 {
+    display: inline-block;
+    color: #7e7e7e;
+    font: 30px/30px 'Oswald', sans-serif;
+    background-color: #fff;
+    margin: 0;
+    padding: 0 10px;
+}
+aside {
+	float: left;
+	width: 250px;
+}
+section {
+	margin-left: 280px;
+	padding-bottom: 50px;
+}
+.aside-menu li {
+    font-weight: 300;
+    list-style-type: square;
+    border-top: 1px solid lightgray;
+}
+.aside-menu li:first-child {
+    border: none;
+}
+.aside-menu li.active {
+    color: #29c5e6;
+}
+.aside-menu a {
+    color: #8f8f8f;
+}
+aside > h2 {
+    background: #29c5e6;
+    font: 14px 'Oswald', sans-serif;
+    color: #fff;
+    padding: 10px;
+    margin: 30px 0 0 0;
+}
+aside > p {
+    background: #f3f3f3;
+    padding: 10px;
+    margin: 0;
+}
+blockquote {
+    margin: 0;
+    background: #29c5e6;
+    padding: 10px 20px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 300;
+}
+blockquote p {
+    color: #fff;
+    font-size: italic;
+    font-size: 20px;
+    margin: 0;
+}
+blockquote cite {
+    display: block;
+    font-size: 18px;
+    font-style: normal;
+    color: #1d8ea6;
+    margin: 0;
+    text-align: right;
+}
+.aside_text {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-stretch: normal;
+}
+figure {
+	display: inline-block;
+	margin: 0;
+	font-family: 'Oswald', sans-serif;
+    width: 150px;
+    height: 200px;
+}
+section > h2 {
+	background: #29c5e6;
+	font: 24px 'Oswald', sans-serif;
+	font-weight: 300;
+	color: #fff;
+	padding: 0 10px;
+	margin: 30px 0 0 0;
+}
+figure figcaption {
+	font-size: 14px;
+	margin-top: 5px;
+}
+figure span {
+	font-size: 14px;
+	color: #29c5e6;
+}
+.team-row figure {
+	margin-top: 3px;
+}
+.team-row figure + figure {
+	margin-left: 20px;
+}
+
+footer {
+	background: #7e7e7e;
+	color: #dbdbdb;
+	font-size: 11px;
+	max-width: 960px;
+		margin: auto;
+}
+.footer {
+	max-width: 960px;
+	margin: auto;
+	padding: 10px 0;
+	height: 90px;
+}
+footer h3 {
+	font: 14px 'Oswald', sans-serif;
+	color: #fff;
+	border-bottom: 1px solid #919191;
+	margin: 0 0 10px 0;
+}
+.twitter time a {
+	color: #b4aeae;
+}
+footer p {
+	margin: 5px 0;
+}
+.twitter {
+	float: left;
+	width: 300px;
+}
+.twitter p {
+	padding-right: 15px;
+}
+footer a {
+	color: #dbdbdb;
+}
+.sitemap {
+	width: 150px;
+	float: left;
+	margin-left: 20px;
+	padding-right: 15px;
+}
+.sitemap div {
+	display: inline-block;
+}
+.sitemap div + div {
+	margin-left: 40px;
+}
+.sitemap a {
+	display: block;
+	text-decoration: none;
+	font-size: 12px;
+	margin-bottom: 5px;
+}
+.sitemap a:hover {
+	text-decoration: underline;
+}
+.social {
+	float: left;
+	margin-left: 20px;
+	width: 130px;
+}
+.social-icon {
+	width: 30px;
+	height: 30px;
+	background: url(../BS_site/Img/social.PNG) no-repeat;
+	display: inline-block;
+	margin-right: 10px;
+}
+.social-icon-small  {
+	width: 16px;
+	height: 16px;
+	background: url(../BS_site/Img/social-small.PNG) no-repeat;
+	display: inline-block;
+	margin: 5px 6px 0 0;
+}
+.twitter {
+	background-position: 0 0;
+}
+.facebook {
+	background-position: -27px 0;
+}
+.google-plus {
+	background-position: -50px 0;
+}
+.vimeo {
+	background-position: 0 0;
+}
+.youtube {
+	background-position: -16px 0;
+}
+.flickr {
+	background-position: -32px 0;
+}
+.instagram {
+	background-position: -48px 0;
+}
+.rss {
+	background-position: -64px 0;
+}
+.footer-logo {
+	float: right;
+	margin-top: 20px;
+	font-size: 10px;
+	text-align: right;
+}
+/* ===== MOBILE FIX (<=768px) ===== */
+@media (max-width: 768px){
+	html,body{font-size:16px;line-height:1.5}
+	.wrapper{max-width:100%;padding:0 16px}
+  
+	/* Шапка: всё в колонку, центрируем */
+	header{padding:12px 0;min-height:auto;background-size:auto 100%}
+	.logo,.discript,form[name="search"]{float:none;margin:8px 0;text-align:center}
+	form[name="search"] input[type="text"]{width:100%;box-sizing:border-box;margin-bottom:8px}
+	form[name="search"] button{width:100%}
+  
+	/* Навигация: по одному пункту в строке (не ломает вширь) */
+	nav{overflow-x:auto}
+	.top-menu li{
+	  display:block;
+	  width:100%;
+	  padding:12px 16px;
+	  margin:0;
+	  border-left:none;
+	  border-top:1px solid lightgray;
+	  box-sizing:border-box;
+	}
+	.top-menu li:first-child{border-top:none}
+	.top-menu a{display:block;color:#7e7e7e;text-decoration:none}
+  
+	/* Основной макет: убираем float-колонки */
+	aside,section{float:none;width:100%;margin:0;padding:0}
+	aside{margin-bottom:24px}
+	section{padding-bottom:32px}
+  
+	/* Сайдбар-меню чуть крупнее клики */
+	.aside-menu li{padding:10px 12px}
+  
+	/* Карточки/фигуры: 2 в ряд, затем 1 в ряд */
+	figure{width:48%;height:auto;margin:8px 1%}
+	.team-row figure + figure{margin-left:0}
+  }
+  
+  /* Более узкие телефоны */
+  @media (max-width: 480px){
+	.wrapper{padding:0 12px}
+	figure{width:100%;margin:8px 0}
+	h1{font-size:24px;line-height:1.2}
+	section>h2,aside>h2{font-size:18px}
+  }
+  
+  /* Футер: стопкой и по центру */
+  @media (max-width: 768px){
+	footer{max-width:100%}
+	.footer{height:auto;padding:16px 0}
+	.footer .twitter,
+	.footer .sitemap,
+	.footer .social,
+	.footer .footer-logo{
+	  float:none;width:100%;margin:8px 0;text-align:center
+	}
+	.sitemap{margin-left:0;padding-right:0}
+	.sitemap div{display:inline-block;min-width:120px;margin:0 10px 10px 10px}
+	.social{margin-left:0}
+  }
+  
+  /* Доступность: видимый фокус */
+  :focus-visible{outline:3px solid #29c5e6;outline-offset:2px}
+  
